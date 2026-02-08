@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Predicación Pública</title>
+
+<style>
+body{
+    font-family: 'Segoe UI', Arial;
+    margin:0;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    color:#333;
+}
+
+header{
+    background:#142850;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+
+header button{
+    padding:10px 25px;
+    margin:5px;
+    font-weight:bold;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    background:#00a8cc;
+    color:white;
+    transition:0.3s;
+}
+
+header button:hover{
+    background:#007ea7;
+}
+
+#login{
+    text-align:center;
+    margin-top:120px;
+    background:white;
+    width:350px;
+    margin-left:auto;
+    margin-right:auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+select, button{
+    padding:8px;
+    font-size:15px;
+}
+
+.section{
+    display:none;
+    padding:30px;
+    text-align:center;
+}
+
+table{
+    border-collapse:collapse;
+    margin:auto;
+    background:white;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+th{
+    background:#27496d;
+    color:white;
+    padding:8px;
+}
+
+td{
+    padding:6px;
+    border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+.dias button{
+    width:55px;
+    height:45px;
+    margin:6px;
+    font-weight:bold;
+    border:none;
+    border-radius:6px;
+    background:#f0f0f0;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.dias button.activo{
+    background:#00c851;
+    color:white;
+}
+
+h2{
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+    <h2 style="color:#142850;">¿Cómo te llamas?</h2>
+    <select id="nombre">
+        <option value="">Seleccionar</option>
+        <option>Abigail Bráñez</option>
+        <option>Adriana Gonzalez</option>
+        <option>Angel Medina</option>
+        <option>Anita Garate</option>
+        <option>Antonia Cárcamo</option>
+        <option>Barbara Castro</option>
+        <option>Benjamin Manzano</option>
+        <option>Betsyabeth Sanchez</option>
+        <option>Blanca de Bráñez</option>
+        <option>Camila Roco</option>
+        <option>Constanza Cárcamo</option>
+        <option>Danilo Pires</option>
+        <option>Doris Diaz</option>
+        <option>Eduardo Po</option>
+        <option>Eleonora de Roco</option>
+        <option>Erika Castro</option>
+        <option>Fernanda de Manzano</option>
+        <option>Haydee Gonzalez</option>
+        <option>Héctor Cárcamo</option>
+        <option>Isabel Mamani</option>
+        <option>Ivette de Guerrero</option>
+        <option>Ivan de Mamani</option>
+        <option>J.C. Mamani</option>
+        <option>Karen Fooks</option>
+        <option>Katherine de Cárcamo</option>
+        <option>Kimberly de Cortes</option>
+        <option>Luis Piñones</option>
+        <option>Luis Troncoso</option>
+        <option>Marco Cárcamo</option>
+        <option>Margarita Aros</option>
+        <option>Marina Cano</option>
+        <option>Mario Roco</option>
+        <option>Mireya Pastene</option>
+        <option>Nicolle de Piñones</option>
+        <option>Nury Dubost</option>
+        <option>Oscar Landivar</option>
+        <option>Paola de Po</option>
+        <option>Raquel Bráñez</option>
+        <option>Roberto Aros</option>
+        <option>Ruth de Cortez</option>
+        <option>Sandra de Pires</option>
+        <option>Valentina Roco</option>
+        <option>Virginia Cespedes</option>
+        <option>Yasmina Cóndores</option>
+    </select>
+    <br><br>
+    <button onclick="entrar()">Entrar</button>
+</div>
+
+<header id="menu" style="display:none;">
+    <button onclick="mostrar('programa')">Programa</button>
+    <button onclick="mostrar('votacion')">Votación</button>
+    <button id="btnListado" style="display:none;" onclick="mostrar('listado')">Listado</button>
+</header>
+
+<!-- PROGRAMA COMPLETO -->
+<div id="programa" class="section">
+    <h2>Programa Febrero 2026</h2>
+    <table>
+        <tr>
+            <th>Fecha</th>
+            <th>Día</th>
+            <th>Hora</th>
+            <th>Publicador</th>
+            <th>Acompañante</th>
+            <th>Lugar</th>
+        </tr>
+
+<div class="section" id="programa" style="display:none;">
+
+<h2 style="text-align:center;">Programa Predicación Pública</h2>
+
+<table border="1" width="100%" style="border-collapse:collapse; text-align:center;">
+
+<tr style="background:#3949ab; color:white;">
+<th>Fecha</th>
+<th>Día</th>
+<th>Horario</th>
+<th>Publicador 1</th>
+<th>Publicador 2</th>
+<th>Lugar</th>
+</tr>
+
+<tr><td>01</td><td>Domingo</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>02</td><td>Lunes</td><td>09:30-12:00</td><td>Doris Salazar</td><td>Vilma Rivas</td><td>Casa Doris</td></tr>
+<tr><td>03</td><td>Martes</td><td>09:30-12:00</td><td>Valentina Cóndores</td><td>Tomas Ramos</td><td>Cancha Rayada</td></tr>
+<tr><td>04</td><td>Miércoles</td><td>09:30-12:00</td><td>Blanca Bráñez</td><td>Paola de Po</td><td>Cancha Rayada</td></tr>
+<tr><td>05</td><td>Jueves</td><td>09:30-12:00</td><td>Doris Salazar</td><td>Adriana Gonzalez</td><td>Casa Doris</td></tr>
+<tr><td>06</td><td>Viernes</td><td>09:30-12:00</td><td>Héctor Cárcamo</td><td>Mario Roco</td><td>Cancha Rayada</td></tr>
+<tr><td>07</td><td>Sábado</td><td>08:00-10:00</td><td>Raquel Bráñez</td><td>Erika Castro</td><td>Interior Feria</td></tr>
+
+<tr><td>08</td><td>Domingo</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>09</td><td>Lunes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>10</td><td>Martes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>11</td><td>Miércoles</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>12</td><td>Jueves</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>13</td><td>Viernes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>14</td><td>Sábado</td><td>08:00-10:00</td><td></td><td></td><td></td></tr>
+
+<tr><td>15</td><td>Domingo</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>16</td><td>Lunes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>17</td><td>Martes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>18</td><td>Miércoles</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>19</td><td>Jueves</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>20</td><td>Viernes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>21</td><td>Sábado</td><td>08:00-10:00</td><td></td><td></td><td></td></tr>
+
+<tr><td>22</td><td>Domingo</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>23</td><td>Lunes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>24</td><td>Martes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>25</td><td>Miércoles</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>26</td><td>Jueves</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>27</td><td>Viernes</td><td>09:30-12:00</td><td></td><td></td><td></td></tr>
+<tr><td>28</td><td>Sábado</td><td>08:00-10:00</td><td></td><td></td><td></td></tr>
+
+</table>
+</div>
+
+
+        <!-- AGREGA AQUÍ TODAS LAS FILAS QUE FALTAN DEL MES -->
+
+    </table>
+</div>
+
+<!-- VOTACION -->
+<div id="votacion" class="section">
+    <h2>¿Qué días puedes salir?</h2>
+    <div class="dias">
+        <button data-dia="L">L</button>
+        <button data-dia="M1">M</button>
+        <button data-dia="M2">M</button>
+        <button data-dia="J">J</button>
+        <button data-dia="V">V</button>
+        <button data-dia="S">S</button>
+        <button data-dia="D">D</button>
+    </div>
+    <br>
+    <button onclick="guardar()">Listo</button>
+</div>
+
+<!-- LISTADO -->
+<div id="listado" class="section" style="display:none;">
+
+    <h2 style="text-align:center;">Listado General</h2>
+
+    <div style="text-align:right; margin-bottom:10px;">
+
+        <button onclick="copiarListado()" 
+            style="padding:8px 15px; background:#1976d2; color:white; border:none; border-radius:6px; cursor:pointer;">
+            📋 Copiar Listado
+        </button>
+
+        <button onclick="restaurarListado()" 
+            style="padding:8px 15px; background:#d32f2f; color:white; border:none; border-radius:6px; cursor:pointer; margin-left:8px;">
+            🔄 Restaurar
+        </button>
+
+
+    </div>
+
+    <table id="tablaListado" border="1" width="100%" 
+        style="border-collapse:collapse; text-align:center;">
+
+        <tr style="background:#3949ab; color:white;">
+            <th>Publicador</th>
+            <th>L</th>
+            <th>M</th>
+            <th>M</th>
+            <th>J</th>
+            <th>V</th>
+            <th>S</th>
+            <th>D</th>
+        </tr>
+
+    </table>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+<!-- Firebase SDKs -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+<script>
+// 🔥 CONFIGURACIÓN FIREBASE
+const firebaseConfig = {
+  apiKey: "AIzaSyDbtilLBVmCJ11BOTd8XYmgSiRfEmLsYoI",
+  authDomain: "predicacion-publica-c834b.firebaseapp.com",
+  databaseURL: "https://predicacion-publica-c834b-default-rtdb.firebaseio.com",
+  projectId: "predicacion-publica-c834b",
+  storageBucket: "predicacion-publica-c834b.appspot.com",
+  messagingSenderId: "192553466492",
+  appId: "1:192553466492:web:409b959c8877a78b09e7f9",
+  measurementId: "G-R9X02QHY4E"
+};
+
+firebase.initializeApp(firebaseConfig);
+const database = firebase.database();
+
+
+
+// 🔥 VARIABLES
+let usuarioActual = "";
+
+const nombres = [
+"Abigail Bráñez","Adriana Gonzalez","Angel Medina","Anita Garate",
+"Antonia Cárcamo","Barbara Castro","Benjamin Manzano","Betsyabeth Sanchez",
+"Blanca de Bráñez","Camila Roco","Constanza Cárcamo","Danilo Pires",
+"Doris Diaz","Eduardo Po","Eleonora de Roco","Erika Castro",
+"Fernanda de Manzano","Haydee Gonzalez","Héctor Cárcamo","Isabel Mamani",
+"Ivette de Guerrero","Ivan de Mamani","J.C. Mamani","Karen Fooks",
+"Katherine de Cárcamo","Kimberly de Cortes","Luis Piñones","Luis Troncoso",
+"Marco Cárcamo","Margarita Aros","Marina Cano","Mario Roco",
+"Mireya Pastene","Nicolle de Piñones","Nury Dubost","Oscar Landivar",
+"Paola de Po","Raquel Bráñez","Roberto Aros","Ruth de Cortez",
+"Sandra de Pires","Valentina Roco","Virginia Cespedes","Yasmina Cóndores"
+];
+
+// 🔥 ENTRAR
+function entrar(){
+
+    let nombre = document.getElementById("nombre").value;
+
+    if(nombre === ""){
+        alert("Selecciona tu nombre");
+        return;
+    }
+
+    usuarioActual = nombre;
+
+    // 🔹 Guardar en localStorage para que no vuelva a preguntar
+    localStorage.setItem("usuarioGuardado", nombre);
+
+    document.getElementById("login").style.display = "none";
+    document.getElementById("menu").style.display = "block";
+
+    mostrar("programa");
+
+    if(nombre === "Roberto Aros"){
+        document.getElementById("btnListado").style.display = "inline-block";
+    }
+
+    // 🔹 GUARDAR NOMBRE EN FIREBASE
+    const idSeguro = nombre.replace(/[.#$\[\]]/g, "");
+
+    database.ref("usuarios/" + idSeguro).set({
+        nombre: nombre,
+        fechaIngreso: new Date().toLocaleString()
+    })
+    .catch((error) => {
+        console.error("Error al guardar usuario:", error);
+    });
+}
+
+// 🔥 MOSTRAR SECCIONES
+function mostrar(id){
+    document.querySelectorAll(".section")
+        .forEach(s => s.style.display = "none");
+
+    document.getElementById(id).style.display = "block";
+
+    if(id === "listado"){
+        cargarListado();
+    }
+}
+
+// 🔥 BOTONES DÍAS
+document.addEventListener("DOMContentLoaded", function(){
+    document.querySelectorAll(".dias button").forEach(b=>{
+        b.addEventListener("click", ()=>{
+            b.classList.toggle("activo");
+        });
+    });
+});
+
+// 🔥 GUARDAR VOTACIÓN EN LA NUBE
+function guardar(){
+
+    if(!usuarioActual){
+        alert("Usuario no identificado");
+        return;
+    }
+
+    let dias = [];
+    document.querySelectorAll(".dias button.activo")
+        .forEach(b => dias.push(b.dataset.dia));
+
+    const idSeguro = usuarioActual.replace(/[.#$\[\]]/g, "");
+
+    database.ref("votos/" + idSeguro)
+        .set({
+            nombre: usuarioActual,
+            dias: dias
+        })
+        .then(() => {
+            alert("Votación guardada correctamente");
+        })
+        .catch((error) => {
+            console.error("Error:", error);
+            alert("Error al guardar");
+        });
+}
+
+// 🔥 CARGAR LISTADO EN TIEMPO REAL
+function cargarListado(){
+
+    let tabla = document.getElementById("tablaListado");
+
+    database.ref("votos").on("value", (snapshot) => {
+
+        const todosLosVotos = snapshot.val() || {};
+
+        tabla.innerHTML = `
+        <tr>
+            <th>Publicador</th>
+            <th>L</th>
+            <th>M</th>
+            <th>M</th>
+            <th>J</th>
+            <th>V</th>
+            <th>S</th>
+            <th>D</th>
+        </tr>`;
+
+        nombres.forEach(nombreLista => {
+
+            let fila = `<tr><td>${nombreLista}</td>`;
+
+            const idSeguro = nombreLista.replace(/[.#$\[\]]/g, "");
+            const registro = todosLosVotos[idSeguro];
+            const diasUsuario = registro ? registro.dias : [];
+
+            ["L","M1","M2","J","V","S","D"].forEach(dia => {
+
+                if(diasUsuario.includes(dia)){
+                    fila += `<td style="background:#a5d6a7;">✔</td>`;
+                } else {
+                    fila += `<td></td>`;
+                }
+
+            });
+
+            fila += `</tr>`;
+            tabla.innerHTML += fila;
+
+        });
+
+    });
+}
+
+function copiarListado(){
+    let tabla = document.getElementById("tablaListado");
+    if(!tabla) return;
+
+    let texto = tabla.innerText;
+
+    navigator.clipboard.writeText(texto)
+        .then(()=> alert("Listado copiado"))
+        .catch(()=> alert("No se pudo copiar"));
+}
+
+function restaurarListado(){
+
+    if(!confirm("¿Seguro que quieres borrar todas las votaciones?")){
+        return;
+    }
+
+    database.ref("votos").remove()
+        .then(() => {
+            alert("Listado restaurado correctamente");
+        })
+        .catch((error) => {
+            console.error(error);
+            alert("Error al restaurar");
+        });
+}
+
+// 🔹 Verificar si ya hay usuario guardado al cargar la página
+window.onload = function(){
+
+    const guardado = localStorage.getItem("usuarioGuardado");
+
+    if(guardado){
+        usuarioActual = guardado;
+
+        document.getElementById("login").style.display = "none";
+        document.getElementById("menu").style.display = "block";
+
+        mostrar("programa");
+
+        if(guardado === "Roberto Aros"){
+            document.getElementById("btnListado").style.display = "inline-block";
+        }
+    }
+}
+
+</script>
+
+
+</body>
+</html>
